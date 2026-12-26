@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-26T01:00:55.732Z",
-  "buildDigest": "sha256:dd35039bd7d2ba1421243fcb8d21ce121c932c107549e680e45dc0348a2d5275",
+  "at": "2026-12-26T01:05:17.832Z",
+  "buildDigest": "sha256:2a98221279d070624a5827bf66f065a102363178f0a397124c91ed93b2f86465",
   "profile": "portfolio",
   "status": "PASS",
   "scope": "subset",
@@ -16,6 +16,18 @@
     "ux": {
       "status": "PASS",
       "summary": "U8 layout passed across 336 frames | U7 44×44 CSS px targets and 8px spacing across 168 touch frames | U3 696 action previews visible before use | U4 696 action previews match state deltas | U28 0 of 264 sampled decisions were choice menus (limit 75%); panel-dominated interaction in 2 sampled frames (review required) | U9 10 losses gave a visible warning | U20 10 loss screens named the measured cause"
+    },
+    "a11y": {
+      "status": "PASS",
+      "summary": "text and touch measurements passed on 18 screens · keyboard 3 passed, 0 pending · manual review pending"
+    },
+    "readability": {
+      "status": "PASS",
+      "summary": "38 text elements readable (canvas text not checked)"
+    },
+    "copy": {
+      "status": "PASS",
+      "summary": "shipped locales have plain titles and short copy with terms introduced in the world"
     }
   }
 }

@@ -2,7 +2,7 @@
   "version": 1,
   "game": "os-clinic",
   "gameVersion": "0.1.0",
-  "at": "2026-12-26T01:01:22.637Z",
+  "at": "2026-12-26T01:08:19.213Z",
   "scope": "full",
   "status": "PASS",
   "suites": {
@@ -36,7 +36,7 @@
       "status": "PASS",
       "summary": "loads, API complete, no errors",
       "details": {
-        "url": "http://127.0.0.1:55263/game/index.html?seed=1",
+        "url": "http://127.0.0.1:58826/game/index.html?seed=1",
         "errors": [],
         "api": {
           "missing": [],
@@ -87,20 +87,20 @@
           },
           "phone": {
             "status": "PASS",
-            "summary": "drawn (212 colours) and alive",
+            "summary": "drawn (213 colours) and alive",
             "details": {
               "platform": "phone",
               "width": 390,
               "height": 844,
               "start": {
-                "variance": 4291.884933819159,
-                "colors": 212,
-                "hash": "bbade21c"
+                "variance": 4291.71713434535,
+                "colors": 213,
+                "hash": "b6317d3c"
               },
               "later": {
-                "variance": 4298.777186840462,
+                "variance": 4286.298689104669,
                 "colors": 210,
-                "hash": "b008d470"
+                "hash": "6818873e"
               }
             }
           }
@@ -129,7 +129,7 @@
               },
               "method": "pointer",
               "seed": 1,
-              "url": "http://127.0.0.1:55263/game/index.html?seed=1&lang=zh-CN",
+              "url": "http://127.0.0.1:58826/game/index.html?seed=1&lang=zh-CN",
               "primary": false,
               "locale": "zh-CN",
               "opening": {
@@ -1475,7 +1475,7 @@
                 },
                 "method": "touch",
                 "seed": 1,
-                "url": "http://127.0.0.1:55263/game/index.html?seed=1&lang=zh-CN",
+                "url": "http://127.0.0.1:58826/game/index.html?seed=1&lang=zh-CN",
                 "primary": true,
                 "locale": "zh-CN",
                 "opening": {
@@ -5549,26 +5549,26 @@
       }
     }
   },
-  "digest": "sha256:52cc1d72504fc045f8c96143adb5f53b4ce4a5e0989c3c491aa022a101bdc30a",
+  "digest": "sha256:4b9a9389b45b615180389bca3461706386a461607e3dda0cd1130b8719c1b884",
   "evidenceDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "profile": "portfolio",
-  "buildDigest": "sha256:dd35039bd7d2ba1421243fcb8d21ce121c932c107549e680e45dc0348a2d5275",
+  "buildDigest": "sha256:2a98221279d070624a5827bf66f065a102363178f0a397124c91ed93b2f86465",
   "runtimeDigest": "fd9783cf2ea3e21bb3bbfd350523076f4bd40659c90a253ffdda85807bfd4400",
   "evidenceSet": {
     "id": "basic:browser",
     "version": 1,
-    "buildDigest": "sha256:dd35039bd7d2ba1421243fcb8d21ce121c932c107549e680e45dc0348a2d5275"
+    "buildDigest": "sha256:2a98221279d070624a5827bf66f065a102363178f0a397124c91ed93b2f86465"
   },
   "shots": [
-    "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-000.png",
-    "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-008.png",
-    "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-016.png",
-    "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-024.png",
-    "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-032.png",
-    "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-039.png",
-    "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/moment-028.png",
-    "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/moment-017.png",
-    "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/moment-009.png"
+    "qa/shots/41a0cecf-840b-4041-b286-fa4c1321c79d/path-000.png",
+    "qa/shots/41a0cecf-840b-4041-b286-fa4c1321c79d/path-008.png",
+    "qa/shots/41a0cecf-840b-4041-b286-fa4c1321c79d/path-016.png",
+    "qa/shots/41a0cecf-840b-4041-b286-fa4c1321c79d/path-024.png",
+    "qa/shots/41a0cecf-840b-4041-b286-fa4c1321c79d/path-032.png",
+    "qa/shots/41a0cecf-840b-4041-b286-fa4c1321c79d/path-039.png",
+    "qa/shots/41a0cecf-840b-4041-b286-fa4c1321c79d/moment-028.png",
+    "qa/shots/41a0cecf-840b-4041-b286-fa4c1321c79d/moment-017.png",
+    "qa/shots/41a0cecf-840b-4041-b286-fa4c1321c79d/moment-009.png"
   ],
   "qualifications": {
     "safety": "PASS",
@@ -5589,47 +5589,47 @@
   "notVerified": "Not verified\nBasic quality checks package safety, licensing and the player path. Human and independent experience review were not performed. Agent, training, determinism, environment, teaching, audio and advanced Harness capabilities are not certified. Additional capabilities need separate evidence; unmeasured claims receive no badge. This report does not establish original mechanics, visual preference, human learning or long-session quality.",
   "basicEvidence": {
     "version": 1,
-    "buildDigest": "sha256:dd35039bd7d2ba1421243fcb8d21ce121c932c107549e680e45dc0348a2d5275",
+    "buildDigest": "sha256:2a98221279d070624a5827bf66f065a102363178f0a397124c91ed93b2f86465",
     "files": [
       {
-        "path": "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/moment-009.png",
-        "sha256": "666dfc08f943027311b6762fbe9b45fbceaa78cbfa4143040dfad05efe80362d"
+        "path": "qa/shots/41a0cecf-840b-4041-b286-fa4c1321c79d/moment-009.png",
+        "sha256": "b882cb5136e30c5dc11d0302b611ac1c5ac6d5247662256ceb812b5d3ff64f09"
       },
       {
-        "path": "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/moment-017.png",
-        "sha256": "b99460ea28c1b17747471b772053566f1b42a47be613b35cc5280a282d3f6d58"
+        "path": "qa/shots/41a0cecf-840b-4041-b286-fa4c1321c79d/moment-017.png",
+        "sha256": "5e5ab6e66f67c96ad0ad76f216a9953fb3b71f0415341484a45219e9d57bd525"
       },
       {
-        "path": "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/moment-028.png",
-        "sha256": "be0c35c9e917b8ed78f78c46f176a116fe2a5645c5edacfe6982e7d439d38e0b"
+        "path": "qa/shots/41a0cecf-840b-4041-b286-fa4c1321c79d/moment-028.png",
+        "sha256": "a924c7aa56e8ee79e891827c2556f835dff01d82c2557e6927dc5b917750fd4d"
       },
       {
-        "path": "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-000.png",
+        "path": "qa/shots/41a0cecf-840b-4041-b286-fa4c1321c79d/path-000.png",
         "sha256": "d5b42447a9e383b588052154c82032e828919e9f766481be740d1e70a52f2436"
       },
       {
-        "path": "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-008.png",
-        "sha256": "6800005278651ae067cc4412990c369503d260609f9e2650dabbfd312622c2eb"
+        "path": "qa/shots/41a0cecf-840b-4041-b286-fa4c1321c79d/path-008.png",
+        "sha256": "d6c2f83c19c4ca0173fcbe294fb35c7f96682b0c91b17e122b147f506ace8b20"
       },
       {
-        "path": "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-016.png",
-        "sha256": "18f5e8bd8cfcf9b7663eb448fb3adc2fb5fd8807f7356e157b03113552cea0e1"
+        "path": "qa/shots/41a0cecf-840b-4041-b286-fa4c1321c79d/path-016.png",
+        "sha256": "99cd74d2c71272dfbca74cf9b1f70a52c04ac706c67c994a27d0f504787535c2"
       },
       {
-        "path": "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-024.png",
-        "sha256": "d8754c604dc1d7e11d0b663a50dd1617c85fd122b64ce5b476e17353dc82966c"
+        "path": "qa/shots/41a0cecf-840b-4041-b286-fa4c1321c79d/path-024.png",
+        "sha256": "f196c56099e158e53562c52f18ca34586bf986835144b306ef417a5d8392374c"
       },
       {
-        "path": "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-032.png",
-        "sha256": "ad425de9ce69b5f3ec5d605b87a153c6bd3732d35ae2429963cf0ccbb75e38cc"
+        "path": "qa/shots/41a0cecf-840b-4041-b286-fa4c1321c79d/path-032.png",
+        "sha256": "16c194340a491b01fd5a3bcf663cb711ec3f4c3e22d63e5d8d770bed10677f82"
       },
       {
-        "path": "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-039.png",
-        "sha256": "d01d5d87a24c7f46da1a5c46d44e41e1eb36e22a63fee18f49a87f96a5c68f3b"
+        "path": "qa/shots/41a0cecf-840b-4041-b286-fa4c1321c79d/path-039.png",
+        "sha256": "1835e3befbdecf285ee88e63cba83f7aba997d925da01d097ff5edda0c96dd01"
       },
       {
         "path": "qa/shots/input-desktop-first-move.png",
-        "sha256": "fe791e823a7383fda4589e2aff9b13bf647d424e2245c05f85c0bd265961ca70"
+        "sha256": "8b04d2f980109514bbacfbd28cd2518f656c04535a9501022d8360e429402383"
       },
       {
         "path": "qa/shots/input-desktop-opening.png",
@@ -5637,7 +5637,7 @@
       },
       {
         "path": "qa/shots/input-phone-first-move.png",
-        "sha256": "d7817b841502fdccfe9927f1e2093f958459f37700bad5f9a883e18f8eaa2999"
+        "sha256": "5b1de650a72b5051a726ac5b9bfaf84734dfe4a8e4147abbaa296498d2994830"
       },
       {
         "path": "qa/shots/input-phone-opening.png",
@@ -5645,11 +5645,11 @@
       },
       {
         "path": "qa/shots/input-phone-result.png",
-        "sha256": "87a17c635921e93baad254f4f6b57b13631dcec908bb73e0f6086971fa5193cf"
+        "sha256": "1fcc163af47e7ef459389bdea630d1f8a296d501bfe4d04166e783542bf842e2"
       },
       {
         "path": "qa/shots/input-phone-retry.png",
-        "sha256": "1456b2b6feb4bfbfbf78adfb9ec34f478e37b5e1fb9a8b14971b8a9a70a576ae"
+        "sha256": "1a58c17ad972e6808a1af6239642c5612c2d175e743c55744b7201e347c7138b"
       }
     ]
   }
