@@ -1,0 +1,344 @@
+{
+  "notes": [
+    "Local Chromium runs, independent of GitHub Actions. Only this test environment was configured to use the unchanged informed policy after source inspection.",
+    "The default upstream allowlist does not include os-clinic. The paired checks use GA_DISABLE_POLICY_TRUST=1.",
+    "For the 100 ms feedback check, null means the measured change did not meet the deadline. The timing varies between runs."
+  ],
+  "localAuto": {
+    "at": "2026-12-26T01:28:17.625Z",
+    "level": "auto",
+    "scope": "full",
+    "status": "FAIL",
+    "buildDigest": "sha256:925c7e272254519b21059923b36071d420fcc9071c3f7c70f2fa8b695dea7860",
+    "suites": {
+      "launch": {
+        "status": "PASS",
+        "summary": "loads, API complete, no errors"
+      },
+      "render": {
+        "status": "PASS",
+        "summary": "drawn and alive on supported platforms"
+      },
+      "input": {
+        "status": "PASS",
+        "summary": "live touch changed state on phone"
+      },
+      "controls": {
+        "status": "PASS",
+        "summary": "Run controls passed on desktop, phone"
+      },
+      "restart": {
+        "status": "PASS",
+        "summary": "Player Restart works and reset and snapshot/restore are exact"
+      },
+      "coreLoop": {
+        "status": "PASS",
+        "summary": "214 episodes ran clean, 214 reached an ending"
+      },
+      "i18n": {
+        "status": "PASS",
+        "summary": "zh-CN, en, and pl replay the same runs across supported viewports"
+      },
+      "feel": {
+        "status": "FAIL",
+        "summary": "phone: U18 \"shift-won\": no accepted target change by 100 ms"
+      },
+      "a11y": {
+        "status": "PASS",
+        "summary": "text and touch measurements passed on 18 screens · keyboard 3 passed, 0 pending · manual review pending"
+      },
+      "onboarding": {
+        "status": "PASS",
+        "summary": "shipped locales show the goal and an opening cue, then confirm the action and show the next cue on sampled devices"
+      },
+      "readability": {
+        "status": "PASS",
+        "summary": "38 text elements readable (canvas text not checked)"
+      },
+      "copy": {
+        "status": "PASS",
+        "summary": "shipped locales have plain titles and short copy with terms introduced in the world"
+      },
+      "firstlook": {
+        "status": "NOT_RUN",
+        "summary": "Ask an independent newcomer to review the local screenshots and fill qa/firstlook.json"
+      },
+      "blind": {
+        "status": "NOT_RUN",
+        "summary": "Missing qa/playtest-v2.json. Prepare a newcomer ticket with npx --no-install ga session blind <dir> --host manual."
+      },
+      "ux": {
+        "status": "PASS",
+        "summary": "U8 layout passed across 336 frames | U7 44×44 CSS px targets and 8px spacing across 168 touch frames | U3 696 action previews visible before use | U4 696 action previews match state deltas | U28 0 of 264 sampled decisions were choice menus (limit 75%); panel-dominated interaction in 2 sampled frames (review required) | U9 10 losses gave a visible warning | U20 10 loss screens named the measured cause"
+      },
+      "notext": {
+        "status": "PASS",
+        "summary": "34 readable normal-mode action labels | 34 visible non-text action marks | 34 actions changed world pixels within 300 ms | win and loss have distinct final frames"
+      },
+      "assets": {
+        "status": "PASS",
+        "summary": "5 asset files (reuse 4, made 1)"
+      },
+      "anim": {
+        "status": "PASS",
+        "summary": "33 action cases passed motion, reduced-motion and frame-time checks"
+      },
+      "art": {
+        "status": "FAIL",
+        "summary": "record: no independent art review (qa/art-review.json)"
+      },
+      "world": {
+        "status": "PASS",
+        "summary": "world 84% of screen, actions in the world, median 23 words"
+      },
+      "life": {
+        "status": "PASS",
+        "summary": "14 visible characters, 12 responsive actions, 9 lines from 3 speakers, 1 NPC exchanges, orthographic depth"
+      },
+      "outcome": {
+        "status": "PASS",
+        "summary": "informed 100%, random 0%, idle 0%; win in ~36 steps"
+      },
+      "difficulty": {
+        "status": "PASS",
+        "summary": "difficulty follows the plan (ρ = 1.00 ≥ 0.9 over 4 beats)"
+      },
+      "dominance": {
+        "status": "PASS",
+        "summary": "no single action type wins on its own (best: dispatch 43%); warning ≥25%: dispatch 43%"
+      },
+      "coverage": {
+        "status": "PASS",
+        "summary": "6/6 rules exercised in 32 held-out episodes"
+      },
+      "groundTruth": {
+        "status": "PASS",
+        "summary": "misconception comparison (informed 100%; K1 0%, K2 0%, K3 0%, K4 0%, K5 52%, K6 48%)"
+      },
+      "determinism": {
+        "status": "PASS",
+        "summary": "5 games (47 actions) replayed identically step by step"
+      },
+      "env": {
+        "status": "PASS",
+        "summary": "RL environment: trains seven-state-process-scheduling; 16 tasks verified across difficulty 1–4, difficulty window passed, no leaks, matched 18 default steps and 12 held-out terminal routes (0 outcome gaps)"
+      },
+      "mastery": {
+        "status": "PASS",
+        "summary": "random → informed (agents/informed.mjs): 0.0% → 100.0% verified success, 64 held-out seeds, paired 95% interval [66.0, 100.0] pp"
+      },
+      "spec": {
+        "status": "FAIL",
+        "summary": "7 built, 0 missing, 0 broken, 1 not assessed of 8; R8 not assessed (no reviewer verdict); release (--profile portfolio and ga publish) needs the reviewer verdicts"
+      },
+      "audio": {
+        "status": "PASS",
+        "summary": "Verified live cue identity, visible impact, muted replay, and master true peak through both endings and retry."
+      },
+      "production": {
+        "status": "NOT_APPLICABLE",
+        "summary": "Package declares no ga-production workflow or milestone contract"
+      },
+      "packageSafety": {
+        "status": "PASS",
+        "summary": "Package inventory and entry checked"
+      }
+    }
+  },
+  "policyDisabled": {
+    "upstream": {
+      "at": "2026-12-26T01:13:23.905Z",
+      "scope": "subset",
+      "status": "FAIL",
+      "buildDigest": "sha256:4d0b1cecc15ded519a24b0a13c5b290037c690f53821973bdd48e0e37182448c",
+      "suites": {
+        "launch": {
+          "status": "PASS",
+          "summary": "loads, API complete, no errors"
+        },
+        "coverage": {
+          "status": "NOT_RUN",
+          "summary": "5/6 rules exercised in 16 held-out episodes; uncovered: K6; run ga trust 'games/os-clinic' after reviewing 'agents/informed.mjs'"
+        },
+        "env": {
+          "status": "FAIL",
+          "summary": "difficulty 1: informed policy won 0/48 and opening-only replay won 0/48 (gap 0.0 percentage points, need more than 12.5). Vary the task after reset so later observations change what the agent should do."
+        },
+        "mastery": {
+          "status": "NOT_RUN",
+          "summary": "random → built-in trained policy: 0.0% → 0.0% verified success, 64 held-out seeds, paired 95% interval [-34.0, 34.0] pp; package policy agents/informed.mjs was deferred. run ga trust 'games/os-clinic' after reviewing 'agents/informed.mjs'"
+        }
+      }
+    },
+    "pullRequest": {
+      "at": "2026-12-26T01:23:18.312Z",
+      "scope": "subset",
+      "status": "FAIL",
+      "buildDigest": "sha256:925c7e272254519b21059923b36071d420fcc9071c3f7c70f2fa8b695dea7860",
+      "suites": {
+        "launch": {
+          "status": "PASS",
+          "summary": "loads, API complete, no errors"
+        },
+        "coverage": {
+          "status": "NOT_RUN",
+          "summary": "5/6 rules exercised in 16 held-out episodes; uncovered: K6; run ga trust 'games/os-clinic' after reviewing 'agents/informed.mjs'"
+        },
+        "env": {
+          "status": "FAIL",
+          "summary": "difficulty 1: informed policy won 0/48 and opening-only replay won 0/48 (gap 0.0 percentage points, need more than 12.5). Vary the task after reset so later observations change what the agent should do."
+        },
+        "mastery": {
+          "status": "NOT_RUN",
+          "summary": "random → built-in trained policy: 0.0% → 0.0% verified success, 64 held-out seeds, paired 95% interval [-34.0, 34.0] pp; package policy agents/informed.mjs was deferred. run ga trust 'games/os-clinic' after reviewing 'agents/informed.mjs'"
+        }
+      }
+    }
+  },
+  "U18": {
+    "upstream": [
+      {
+        "at": "2026-12-26T01:18:43.439Z",
+        "buildDigest": "sha256:4d0b1cecc15ded519a24b0a13c5b290037c690f53821973bdd48e0e37182448c",
+        "status": "FAIL",
+        "profiles": [
+          {
+            "platform": "desktop",
+            "status": "PASS",
+            "msToFirstVisualChange": {
+              "shift-won": 51.112060546875,
+              "shift-lost": 34.814697265625
+            }
+          },
+          {
+            "platform": "phone",
+            "status": "FAIL",
+            "msToFirstVisualChange": {
+              "shift-won": 74.258056640625,
+              "shift-lost": null
+            }
+          }
+        ]
+      }
+    ],
+    "beforeHistoryFix": [
+      {
+        "at": "2026-12-26T01:19:42.034Z",
+        "buildDigest": "sha256:2a98221279d070624a5827bf66f065a102363178f0a397124c91ed93b2f86465",
+        "status": "FAIL",
+        "profiles": [
+          {
+            "platform": "desktop",
+            "status": "PASS",
+            "msToFirstVisualChange": {
+              "shift-won": 45.333984375,
+              "shift-lost": 47.0068359375
+            }
+          },
+          {
+            "platform": "phone",
+            "status": "FAIL",
+            "msToFirstVisualChange": {
+              "shift-won": null,
+              "shift-lost": 72.65673828125
+            }
+          }
+        ]
+      },
+      {
+        "at": "2026-12-26T01:18:06.599Z",
+        "buildDigest": "sha256:2a98221279d070624a5827bf66f065a102363178f0a397124c91ed93b2f86465",
+        "status": "FAIL",
+        "profiles": [
+          {
+            "platform": "desktop",
+            "status": "PASS",
+            "msToFirstVisualChange": {
+              "shift-won": 33.718994140625,
+              "shift-lost": 36.35205078125
+            }
+          },
+          {
+            "platform": "phone",
+            "status": "FAIL",
+            "msToFirstVisualChange": {
+              "shift-won": 74.47412109375,
+              "shift-lost": null
+            }
+          }
+        ]
+      },
+      {
+        "at": "2026-12-26T01:19:19.508Z",
+        "buildDigest": "sha256:2a98221279d070624a5827bf66f065a102363178f0a397124c91ed93b2f86465",
+        "status": "PASS",
+        "profiles": [
+          {
+            "platform": "desktop",
+            "status": "PASS",
+            "msToFirstVisualChange": {
+              "shift-won": 35.951171875,
+              "shift-lost": 34.85595703125
+            }
+          },
+          {
+            "platform": "phone",
+            "status": "PASS",
+            "msToFirstVisualChange": {
+              "shift-won": 72.56396484375,
+              "shift-lost": 74.39404296875
+            }
+          }
+        ]
+      }
+    ],
+    "pullRequest": [
+      {
+        "at": "2026-12-26T01:28:17.625Z",
+        "buildDigest": "sha256:925c7e272254519b21059923b36071d420fcc9071c3f7c70f2fa8b695dea7860",
+        "status": "FAIL",
+        "profiles": [
+          {
+            "platform": "desktop",
+            "status": "PASS",
+            "msToFirstVisualChange": {
+              "shift-won": 64.291748046875,
+              "shift-lost": 47.43896484375
+            }
+          },
+          {
+            "platform": "phone",
+            "status": "FAIL",
+            "msToFirstVisualChange": {
+              "shift-won": null,
+              "shift-lost": 81.951904296875
+            }
+          }
+        ]
+      },
+      {
+        "at": "2026-12-26T01:28:58.019Z",
+        "buildDigest": "sha256:925c7e272254519b21059923b36071d420fcc9071c3f7c70f2fa8b695dea7860",
+        "status": "PASS",
+        "profiles": [
+          {
+            "platform": "desktop",
+            "status": "PASS",
+            "msToFirstVisualChange": {
+              "shift-won": 62.905029296875,
+              "shift-lost": 47.216064453125
+            }
+          },
+          {
+            "platform": "phone",
+            "status": "PASS",
+            "msToFirstVisualChange": {
+              "shift-won": 71.46484375,
+              "shift-lost": 72.550048828125
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
