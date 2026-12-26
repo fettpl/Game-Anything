@@ -2,7 +2,7 @@
   "version": 1,
   "game": "os-clinic",
   "gameVersion": "0.1.0",
-  "at": "2026-12-26T00:45:08.102Z",
+  "at": "2026-12-26T01:01:22.637Z",
   "scope": "full",
   "status": "PASS",
   "suites": {
@@ -36,7 +36,7 @@
       "status": "PASS",
       "summary": "loads, API complete, no errors",
       "details": {
-        "url": "http://127.0.0.1:51954/game/index.html?seed=1",
+        "url": "http://127.0.0.1:55263/game/index.html?seed=1",
         "errors": [],
         "api": {
           "missing": [],
@@ -56,14 +56,14 @@
         "width": 1280,
         "height": 800,
         "start": {
-          "variance": 3982.9501347355563,
+          "variance": 3981.0911561683097,
           "colors": 128,
-          "hash": "6122bf44"
+          "hash": "13f6a74c"
         },
         "later": {
-          "variance": 3980.1025026689167,
-          "colors": 127,
-          "hash": "306f3cfb"
+          "variance": 3980.4298334232735,
+          "colors": 128,
+          "hash": "6f0cee66"
         },
         "profiles": {
           "desktop": {
@@ -74,33 +74,33 @@
               "width": 1280,
               "height": 800,
               "start": {
-                "variance": 3982.9501347355563,
+                "variance": 3981.0911561683097,
                 "colors": 128,
-                "hash": "6122bf44"
+                "hash": "13f6a74c"
               },
               "later": {
-                "variance": 3980.1025026689167,
-                "colors": 127,
-                "hash": "306f3cfb"
+                "variance": 3980.4298334232735,
+                "colors": 128,
+                "hash": "6f0cee66"
               }
             }
           },
           "phone": {
             "status": "PASS",
-            "summary": "drawn (210 colours) and alive",
+            "summary": "drawn (212 colours) and alive",
             "details": {
               "platform": "phone",
               "width": 390,
               "height": 844,
               "start": {
-                "variance": 4302.400624169937,
-                "colors": 210,
-                "hash": "fbd74b43"
+                "variance": 4291.884933819159,
+                "colors": 212,
+                "hash": "bbade21c"
               },
               "later": {
-                "variance": 4303.112077177,
-                "colors": 209,
-                "hash": "84aaee69"
+                "variance": 4298.777186840462,
+                "colors": 210,
+                "hash": "b008d470"
               }
             }
           }
@@ -129,7 +129,7 @@
               },
               "method": "pointer",
               "seed": 1,
-              "url": "http://127.0.0.1:51954/game/index.html?seed=1&lang=zh-CN",
+              "url": "http://127.0.0.1:55263/game/index.html?seed=1&lang=zh-CN",
               "primary": false,
               "locale": "zh-CN",
               "opening": {
@@ -1475,7 +1475,7 @@
                 },
                 "method": "touch",
                 "seed": 1,
-                "url": "http://127.0.0.1:51954/game/index.html?seed=1&lang=zh-CN",
+                "url": "http://127.0.0.1:55263/game/index.html?seed=1&lang=zh-CN",
                 "primary": true,
                 "locale": "zh-CN",
                 "opening": {
@@ -5549,26 +5549,26 @@
       }
     }
   },
-  "digest": "sha256:24c2cb69f32c1c33bcb3aabccc5336bb921400623aec7872bb51c934c49f4bd8",
+  "digest": "sha256:52cc1d72504fc045f8c96143adb5f53b4ce4a5e0989c3c491aa022a101bdc30a",
   "evidenceDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "profile": "portfolio",
-  "buildDigest": "sha256:209c6d33f43e44c3ec4fe492d92cb0682ed6a35791429fb5696ed9c1149617c8",
+  "buildDigest": "sha256:dd35039bd7d2ba1421243fcb8d21ce121c932c107549e680e45dc0348a2d5275",
   "runtimeDigest": "fd9783cf2ea3e21bb3bbfd350523076f4bd40659c90a253ffdda85807bfd4400",
   "evidenceSet": {
     "id": "basic:browser",
     "version": 1,
-    "buildDigest": "sha256:209c6d33f43e44c3ec4fe492d92cb0682ed6a35791429fb5696ed9c1149617c8"
+    "buildDigest": "sha256:dd35039bd7d2ba1421243fcb8d21ce121c932c107549e680e45dc0348a2d5275"
   },
   "shots": [
-    "qa/shots/23991171-7bcb-46bc-9c17-06afe9410aee/path-000.png",
-    "qa/shots/23991171-7bcb-46bc-9c17-06afe9410aee/path-008.png",
-    "qa/shots/23991171-7bcb-46bc-9c17-06afe9410aee/path-016.png",
-    "qa/shots/23991171-7bcb-46bc-9c17-06afe9410aee/path-024.png",
-    "qa/shots/23991171-7bcb-46bc-9c17-06afe9410aee/path-032.png",
-    "qa/shots/23991171-7bcb-46bc-9c17-06afe9410aee/path-039.png",
-    "qa/shots/23991171-7bcb-46bc-9c17-06afe9410aee/moment-028.png",
-    "qa/shots/23991171-7bcb-46bc-9c17-06afe9410aee/moment-017.png",
-    "qa/shots/23991171-7bcb-46bc-9c17-06afe9410aee/moment-009.png"
+    "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-000.png",
+    "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-008.png",
+    "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-016.png",
+    "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-024.png",
+    "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-032.png",
+    "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-039.png",
+    "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/moment-028.png",
+    "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/moment-017.png",
+    "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/moment-009.png"
   ],
   "qualifications": {
     "safety": "PASS",
@@ -5589,47 +5589,47 @@
   "notVerified": "Not verified\nBasic quality checks package safety, licensing and the player path. Human and independent experience review were not performed. Agent, training, determinism, environment, teaching, audio and advanced Harness capabilities are not certified. Additional capabilities need separate evidence; unmeasured claims receive no badge. This report does not establish original mechanics, visual preference, human learning or long-session quality.",
   "basicEvidence": {
     "version": 1,
-    "buildDigest": "sha256:209c6d33f43e44c3ec4fe492d92cb0682ed6a35791429fb5696ed9c1149617c8",
+    "buildDigest": "sha256:dd35039bd7d2ba1421243fcb8d21ce121c932c107549e680e45dc0348a2d5275",
     "files": [
       {
-        "path": "qa/shots/23991171-7bcb-46bc-9c17-06afe9410aee/moment-009.png",
-        "sha256": "12706708f1ef9a8baf731f10ff9a02267287b6c432485b53ad79650d1de24949"
+        "path": "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/moment-009.png",
+        "sha256": "666dfc08f943027311b6762fbe9b45fbceaa78cbfa4143040dfad05efe80362d"
       },
       {
-        "path": "qa/shots/23991171-7bcb-46bc-9c17-06afe9410aee/moment-017.png",
-        "sha256": "7d827a8c769250abdfbe50d534f337a1bc6414b2f214ebdb456f1cc9f7466cc3"
+        "path": "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/moment-017.png",
+        "sha256": "b99460ea28c1b17747471b772053566f1b42a47be613b35cc5280a282d3f6d58"
       },
       {
-        "path": "qa/shots/23991171-7bcb-46bc-9c17-06afe9410aee/moment-028.png",
-        "sha256": "f3a2f46c81210c626f18aeadb7fc43c7e2a672fa238c3d5bccdc16ddf3c027af"
+        "path": "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/moment-028.png",
+        "sha256": "be0c35c9e917b8ed78f78c46f176a116fe2a5645c5edacfe6982e7d439d38e0b"
       },
       {
-        "path": "qa/shots/23991171-7bcb-46bc-9c17-06afe9410aee/path-000.png",
+        "path": "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-000.png",
         "sha256": "d5b42447a9e383b588052154c82032e828919e9f766481be740d1e70a52f2436"
       },
       {
-        "path": "qa/shots/23991171-7bcb-46bc-9c17-06afe9410aee/path-008.png",
-        "sha256": "0dc4bd6e2791e3a3c94b3999f686c5f8f03dd52dc9529d201223643ca4cf25f4"
+        "path": "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-008.png",
+        "sha256": "6800005278651ae067cc4412990c369503d260609f9e2650dabbfd312622c2eb"
       },
       {
-        "path": "qa/shots/23991171-7bcb-46bc-9c17-06afe9410aee/path-016.png",
-        "sha256": "ef0981e2fd3b92a43568d267e55bdd1c95d745b40fb3f75933d2e7bab8d72717"
+        "path": "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-016.png",
+        "sha256": "18f5e8bd8cfcf9b7663eb448fb3adc2fb5fd8807f7356e157b03113552cea0e1"
       },
       {
-        "path": "qa/shots/23991171-7bcb-46bc-9c17-06afe9410aee/path-024.png",
-        "sha256": "f346f12c6e8c30a777ffed4e08a49744aca2cc7804d6aa82684256b23db95036"
+        "path": "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-024.png",
+        "sha256": "d8754c604dc1d7e11d0b663a50dd1617c85fd122b64ce5b476e17353dc82966c"
       },
       {
-        "path": "qa/shots/23991171-7bcb-46bc-9c17-06afe9410aee/path-032.png",
-        "sha256": "a6c1341343a749e9aed3537dd464db79300face700ba2eb6eb0145fe6192c2ab"
+        "path": "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-032.png",
+        "sha256": "ad425de9ce69b5f3ec5d605b87a153c6bd3732d35ae2429963cf0ccbb75e38cc"
       },
       {
-        "path": "qa/shots/23991171-7bcb-46bc-9c17-06afe9410aee/path-039.png",
-        "sha256": "de65f3af677739a67a0594e7da09317910ff531671883cbc97fa15eb7396f4af"
+        "path": "qa/shots/3a45be15-ebda-4d5f-b523-cb663d3623a9/path-039.png",
+        "sha256": "d01d5d87a24c7f46da1a5c46d44e41e1eb36e22a63fee18f49a87f96a5c68f3b"
       },
       {
         "path": "qa/shots/input-desktop-first-move.png",
-        "sha256": "a8d03a64fc82162822c6b87c6cd43772adf9efa32385dd8c57ba69e94e232c22"
+        "sha256": "fe791e823a7383fda4589e2aff9b13bf647d424e2245c05f85c0bd265961ca70"
       },
       {
         "path": "qa/shots/input-desktop-opening.png",
@@ -5637,15 +5637,15 @@
       },
       {
         "path": "qa/shots/input-phone-first-move.png",
-        "sha256": "a5c6d73c3dee6f2deb608c6d396ce8138c4f31a9c144e049117b02969d1b048d"
+        "sha256": "d7817b841502fdccfe9927f1e2093f958459f37700bad5f9a883e18f8eaa2999"
       },
       {
         "path": "qa/shots/input-phone-opening.png",
-        "sha256": "480f5af50b9880c97bd95a883ffb48b733c5c8949f0277004c671da1f8219211"
+        "sha256": "e4ea3e1e97be39e3b4beadfddc22ce5e5828a8756295290c819342898202f5c8"
       },
       {
         "path": "qa/shots/input-phone-result.png",
-        "sha256": "b04b1518e7ee8a6d5089a384d293dd297a5b6db0a6e595ad935a628304ce29d3"
+        "sha256": "87a17c635921e93baad254f4f6b57b13631dcec908bb73e0f6086971fa5193cf"
       },
       {
         "path": "qa/shots/input-phone-retry.png",
